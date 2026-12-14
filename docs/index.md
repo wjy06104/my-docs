@@ -17,5 +17,5 @@
 
 
 
-本页面用于验证GitHub Actions自动部署。
+本页面用于验证GitHub Actions自动部署
 
